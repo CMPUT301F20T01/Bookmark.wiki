@@ -70,6 +70,7 @@ US 05.04.01
 
 Borrowing
 
+NOTE: THIS MIGHT BE REMOVED BECAUSE STATE IS UNDEFINED INBETWEEN BOTH BEING SCANNED
 US 06.01.01
 - [ ] As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
 
