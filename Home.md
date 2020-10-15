@@ -7,7 +7,7 @@ This is the wiki for the CMPUT301F20T01 team project. This project will be a Jav
 | `hennig1`  | [@kylehennig](https://github.com/kylehennig)       |
 | `mbadam`   | [@mitchadam](https://github.com/mitchadam)         |
 | `nayan`    | [@nayancprakash](https://github.com/nayancprakash) |
-| `rkortbe`  | [@ryankortbeek](https://github.com/ryankortbeek)   |
+| `rakortbe`  | [@ryankortbeek](https://github.com/ryankortbeek)   |
 | `kstanisz` | [@konradstanski](https://github.com/konradstanski) |
 | `claerhou` | [@imswebra](https://github.com/imswebra)           |
 
