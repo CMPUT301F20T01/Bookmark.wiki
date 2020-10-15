@@ -2,14 +2,14 @@
 This is the wiki for the CMPUT301F20T01 team project. This project will be a Java Android app that allows users to track, lend and borrow books.
 
 ### Team Members
-| CCID       | Github Account |
-| ---------- | -------------- |
-| `hennig1`  | @kylehennig    |
-| `mbadam`   | @mitchadam     |
-| `nayan`    | @nayancprakash |
-| `rkortbe`  | @ryankortbeek  |
-| `kstanisz` | @konradstanski |
-| `claerhou` | @imswebra      |
+| CCID       | Github Account                                     |
+| ---------- | -------------------------------------------------- |
+| `hennig1`  | [@kylehennig](https://github.com/kylehennig)       |
+| `mbadam`   | [@mitchadam](https://github.com/mitchadam)         |
+| `nayan`    | [@nayancprakash](https://github.com/nayancprakash) |
+| `rkortbe`  | [@ryankortbeek](https://github.com/ryankortbeek)   |
+| `kstanisz` | [@konradstanski](https://github.com/konradstanski) |
+| `claerhou` | [@imswebra](https://github.com/imswebra)           |
 
 ### Project Part 2 - Preparation
 
