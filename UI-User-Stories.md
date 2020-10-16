@@ -1,8 +1,10 @@
 # UI Mockup
-To see the full Figma diagram, follow [this link](https://www.figma.com/file/nG2Y9B8SW80kW8W41k7jN4/CMPUT-301?node-id=0%3A1). Individual exports of the individual screens can also be seen below.
+To see the full Figma diagram, follow [this link](https://www.figma.com/file/nG2Y9B8SW80kW8W41k7jN4/CMPUT-301?node-id=0%3A1). Note that as a non-collaborator, you will not be able to see the arrows connecting each screen as you can in the preview below. You can however use the play button in the top right to simulate navigating the app (walking these connections), but there are some shared screens from which you will not be able to navigate back from; Figma does not support navigating back up to multiple "parent" screens.
+
+Individual exports of the individual screens can also be seen below.
 
 Figma Preview:
-![](ui-imgs/ui-arrows.png)
+![Figma Preview](ui-imgs/ui-arrows.png)
 
 ## UI pages by name
 [Accepted Book Details](ui-imgs/Accepted-Book-Details.svg)\
