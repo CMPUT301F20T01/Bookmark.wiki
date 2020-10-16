@@ -17,7 +17,5 @@ for f in *.svg; do
             ;;
     esac
 
-    echo "[${f%.*}](ui-imgs/$filename)" >> $mdFileName
+    echo "[${f%.*}](ui-imgs/$filename)\\" >> $mdFileName
 done;
-
-
