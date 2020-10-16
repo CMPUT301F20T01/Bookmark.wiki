@@ -1,7 +1,10 @@
-# UI user stories
+# UI Mockup
+To see the full Figma diagram, follow [this link](https://www.figma.com/file/nG2Y9B8SW80kW8W41k7jN4/CMPUT-301?node-id=0%3A1). Individual exports of the individual screens can also be seen below.
+
+Figma Preview:
+![](ui-imgs/ui-arrows.png)
 
 ## UI pages by name
-
 [Accepted Book Details](ui-imgs/Accepted-Book-Details.svg)\
 [Accept Request](ui-imgs/Accept-Request.svg)\
 [Add Book](ui-imgs/Add-Book.svg)\
