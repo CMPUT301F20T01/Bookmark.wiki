@@ -21,6 +21,6 @@ For the product backlog, GitHub issues were made for each user story so we could
 For the UI Figma was used to design the mockups and storyboard sequence. This will greatly assist the team when developing the app in understanding what UI is required. The UI can be found [here](https://github.com/CMPUT301F20T01/Bookmark/wiki/UI-User-Stories).
 
 #### 3. Object Oriented Analysis
-The OOA can be found in the doc directory. In accordance with instructions from Dr. Ken Wong, entity classes were focused on. This UML will assist the team in understanding the necessary models and their interactions when developing the app.
+The OOA can be found [here](https://github.com/CMPUT301F20T01/Bookmark/wiki/Unified-Modeling-Language). In accordance with instructions from Dr. Ken Wong, entity classes were focused on. This UML will assist the team in understanding the necessary models and their interactions when developing the app.
 
 > **Note:** The above information will be kept up to date as the project evolves.
