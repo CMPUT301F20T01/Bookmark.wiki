@@ -6,8 +6,7 @@ if [ -f $mdFileName ]; then
     rm $mdFileName
 fi
 
-# Rename all the files to have hyphens instead of spaces
-for f in *.png; do
+for f in *.svg; do
     case "$f" in
         *\ * ) # Has space in name
             filename=${f// /-}
