@@ -18,8 +18,9 @@ The goal of these rules is simply to define a standard which improves git workfl
 
 
 ### Editor Setup
-Most of these style guide rules can be handled automatically by your editor/IDE. Below are a handful of configuration guides, feel free to add your program of choice if it's missing.
-> **TODO:** These can also probably be handled by git directly via configs or hooks. If anyone takes the time to figure that out, feel free to add instructions for that here
+Most of these style guide rules can be handled automatically by your editor of choice. A [.editorconfig file](https://editorconfig.org/) has been provided to configure your editor to meet our standards. Visual Studio Code requires you install the [EditorConfig plugin](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig). Android Studio will be automatically configured.
+
+Below are a handful of configuration guides, feel free to add your program of choice if it's missing.
 
 #### VSCode
 In your `settings.json` file (which can be opened from the main settings page), add the following. Note that most of these are defaults anyways, but are explicitly stated here if you want to make project-level settings that conflict with global settings:
