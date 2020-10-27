@@ -2,14 +2,14 @@
 This is the wiki for the CMPUT301F20T01 team project. This project will be a Java Android app that allows users to track, lend and borrow books.
 
 ### Team Members
-| CCID       | Github Account                                     | Primary Job                     |
-| ---------- | -------------------------------------------------- | -----------                     |
-| `hennig1`  | [@kylehennig](https://github.com/kylehennig)       | UML to Java (database/Firebase)  |
-| `mbadam`   | [@mitchadam](https://github.com/mitchadam)         | Book Details, ISBN Scanning |
-| `nayan`    | [@nayancprakash](https://github.com/nayancprakash) | Managing requests |
-| `rakortbe`  | [@ryankortbeek](https://github.com/ryankortbeek)   | Listing borrowed, requested, and available books |
-| `kstanisz` | [@konradstanski](https://github.com/konradstanski) | Profiles, Main Menu, Login
-| `claerhou` | [@imswebra](https://github.com/imswebra)           | Shared dialog fragements |
+| CCID       | Github Account                                     | Primary Job                     | Job Story Points (approx.) |
+| ---------- | -------------------------------------------------- | -----------                     | |
+| `hennig1`  | [@kylehennig](https://github.com/kylehennig)       | UML to Java (database/Firebase)  | 23 |
+| `mbadam`   | [@mitchadam](https://github.com/mitchadam)         | Book Details, ISBN Scanning | 14 |
+| `nayan`    | [@nayancprakash](https://github.com/nayancprakash) | Managing requests | 39 |
+| `rakortbe`  | [@ryankortbeek](https://github.com/ryankortbeek)   | Listing borrowed, requested, and available books | 17 |
+| `kstanisz` | [@konradstanski](https://github.com/konradstanski) | Profiles, Main Menu, Login | 26 |
+| `claerhou` | [@imswebra](https://github.com/imswebra)           | Shared dialog fragements | 18 |
 
 ### Project Part 2 - Preparation
 
