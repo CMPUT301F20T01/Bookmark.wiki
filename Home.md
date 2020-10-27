@@ -3,7 +3,7 @@ This is the wiki for the CMPUT301F20T01 team project. This project will be a Jav
 
 ### Team Members
 | CCID       | Github Account                                     | Primary Job                     | Job Story Points (approx.) |
-| ---------- | -------------------------------------------------- | -----------                     | |
+| ---------- | -------------------------------------------------- | -----------                     | ----- |
 | `hennig1`  | [@kylehennig](https://github.com/kylehennig)       | UML to Java (database/Firebase)  | 23 |
 | `mbadam`   | [@mitchadam](https://github.com/mitchadam)         | Book Details, ISBN Scanning | 14 |
 | `nayan`    | [@nayancprakash](https://github.com/nayancprakash) | Managing requests | 39 |
