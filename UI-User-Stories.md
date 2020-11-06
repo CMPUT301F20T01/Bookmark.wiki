@@ -33,7 +33,7 @@ Figma Preview:
 [Requested Book Details](ui-imgs/Requested-Book-Details.svg)\
 [Scan ISBN](ui-imgs/Scan-ISBN.svg)\
 [Signup](ui-imgs/Signup.svg)\
-[View Profile](ui-imgs/View-Profile.svg)\
+[View Profile](ui-imgs/View-Profile.svg)
 
 ## Table of user stories and related pages
 
