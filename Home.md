@@ -34,13 +34,13 @@ The OOA can be found [here](https://github.com/CMPUT301F20T01/Bookmark/wiki/Unif
 We have addressed TA feedback by creating a glossary and adding UI, controller and database classes to the UML
 
 #### 2. Code Base of Prototype
-Substantial progress has been made on the source code. The 'high risk' tasks of establishing a connection to the database and ISBN scanning have both been achieved. As well as functioning UI
+Substantial progress has been made on the source code. Several 'high risk' tasks have been completed such as establishing a connection to the database, implementing ISBN scanning, and interfacing with the Android system camera and photo selector. In addition, much of the UI navigation and functionality has been implemented.
 
 #### 3. Code Documentation
 Every source code file has a comment describing its role and purpose as well as the primary author.
 
 #### 4. Test Cases
-Unit test cases have been developed for the database. Basic intent testing have also been developed for the current UI
+Unit test cases have been developed for the database. Basic intent testing has also been developed for the current UI.
 
 #### 5. Object-Oriented Design
 The UML diagram has been updated to reflect the development this far. Notably, the TA feedback regarding DB, Model and controller classes has been addressed.
@@ -56,4 +56,3 @@ The KanBan board is being used to track what stories are assigned to each team m
 
 #### 9. Demonstration
 The demonstration will be done using an android phone and screen sharing in the weekly zoom meeting by Eric.
-
