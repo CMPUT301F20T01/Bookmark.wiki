@@ -33,7 +33,7 @@ The OOA can be found [here](https://github.com/CMPUT301F20T01/Bookmark/wiki/Unif
 #### 1. Addressing Feedback
 We have addressed TA feedback by creating a glossary and adding UI, controller and database classes to the UML
 
-#### 2.
+#### 2. Code Base of Prototype
 Substantial progress has been made on the source code. The 'high risk' tasks of establishing a connection to the database and ISBN scanning have both been achieved. As well as functioning UI
 
 #### 3. Code Documentation
