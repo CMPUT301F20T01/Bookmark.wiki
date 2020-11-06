@@ -20,6 +20,7 @@ Figma Preview:
 [Filter Dialog Fragment](ui-imgs/Filter-Dialog-Fragment.svg)\
 [Image Preview Dialog Fragment](ui-imgs/Image-Preview-Dialog-Fragment.svg)\
 [Image Select Dialog Fragment](ui-imgs/Image-Select-Dialog-Fragment.svg)\
+[Login](ui-imgs/Login.svg)\
 [Main Menu](ui-imgs/Main-Menu.svg)\
 [Manage Requests](ui-imgs/Manage-Requests.svg)\
 [My Accepted Book Details](ui-imgs/My-Accepted-Book-Details.svg)\
@@ -31,8 +32,8 @@ Figma Preview:
 [Pending Requests](ui-imgs/Pending-Requests.svg)\
 [Requested Book Details](ui-imgs/Requested-Book-Details.svg)\
 [Scan ISBN](ui-imgs/Scan-ISBN.svg)\
-[Take Photo](ui-imgs/Take-Photo.svg)\
-[View Profile](ui-imgs/View-Profile.svg)
+[Signup](ui-imgs/Signup.svg)\
+[View Profile](ui-imgs/View-Profile.svg)\
 
 ## Table of user stories and related pages
 
