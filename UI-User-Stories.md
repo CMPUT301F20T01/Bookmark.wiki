@@ -18,7 +18,6 @@ Figma Preview:
 [Explore Book Details](ui-imgs/Explore-Book-Details.svg)\
 [Explore](ui-imgs/Explore.svg)\
 [Filter Dialog Fragment](ui-imgs/Filter-Dialog-Fragment.svg)\
-[Image Preview Dialog Fragment](ui-imgs/Image-Preview-Dialog-Fragment.svg)\
 [Image Select Dialog Fragment](ui-imgs/Image-Select-Dialog-Fragment.svg)\
 [Login](ui-imgs/Login.svg)\
 [Main Menu](ui-imgs/Main-Menu.svg)\
