@@ -1,1 +1,0 @@
-* Pull the User's GPS location to set an accepted request's meeting location
