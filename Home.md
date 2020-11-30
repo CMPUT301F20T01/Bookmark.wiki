@@ -56,3 +56,6 @@ The KanBan board is being used to track what stories are assigned to each team m
 
 #### 9. Demonstration
 The demonstration will be done using an android phone and screen sharing in the weekly zoom meeting by Eric.
+
+## Project Part 4
+javadoc is in the doc folder
