@@ -10,7 +10,7 @@ This is the wiki for the CMPUT301F20T01 team project. This project will be a Jav
 | `mbadam` | [@mitchadam](https://github.com/mitchadam) | Book details, ISBN scanning | 20 |
 | `nayan` | [@nayancprakash](https://github.com/nayancprakash) | Managing requests | 33 |
 | `rakortbe` | [@ryankortbeek](https://github.com/ryankortbeek) | List books borrowed, requested, available | 23 |
-| `kstanisz` | [@konradstanski](https://github.com/konradstanski) | Profiles, main menu, login | 26 |
+| `kstanisz` | [@konradstanski](https://github.com/konradstanski) | Profiles, navigation drawer, login | 26 |
 | `claerhou` | [@imswebra](https://github.com/imswebra) | Shared dialog fragements | 18 |
 
 ### Project Part 2 - Preparation
